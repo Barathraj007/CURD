@@ -18,7 +18,8 @@ To develop a Django-based web application that performs CRUD (Create, Read, Upda
 10. Run the Django development server and perform all CRUD operations through the web browser.
 
 ## PROGRAM
-```
+```c
+
 <!DOCTYPE html>
 <html>
 <head>
@@ -26,31 +27,34 @@ To develop a Django-based web application that performs CRUD (Create, Read, Upda
 </head>
 
 <body>
+    <center>
 
-    <h2>Customer Churn Rate Calculator</h2>
+        <h2>Customer Churn Rate Calculator</h2>
 
-    <form method="POST">
-        {% csrf_token %}
+        <form method="POST">
+            {% csrf_token %}
 
-        <label>Total Customers at Start:</label><br>
-        <input type="number" name="cstart" required min="1">
-        <br><br>
+            <label>Total Customers at Start:</label><br>
+            <input type="number" name="cstart" required min="1">
+            <br><br>
 
-        <label>Customers Lost:</label><br>
-        <input type="number" name="clost" required min="0">
-        <br><br>
+            <label>Customers Lost:</label><br>
+            <input type="number" name="clost" required min="0">
+            <br><br>
 
-        <button type="submit">Calculate</button>
-    </form>
+            <button type="submit">Calculate</button>
+        </form>
 
-    {% if churn is not None %}
-        <h3>Customer Start: {{ cstart }}</h3>
-        <h3>Customers Lost: {{ clost }}</h3>
-        <h3>Customer Churn Rate: {{ churn }} %</h3>
-    {% endif %}
+        {% if churn is not None %}
+            <h3>Customer Start: {{ cstart }}</h3>
+            <h3>Customers Lost: {{ clost }}</h3>
+            <h3>Customer Churn Rate: {{ churn }} %</h3>
+        {% endif %}
 
+    </center>
 </body>
 </html>
+
 
 ```
 
