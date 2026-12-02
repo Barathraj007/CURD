@@ -58,7 +58,8 @@ To develop a Django-based web application that performs CRUD (Create, Read, Upda
 
 ## OUTPUT
 
-![alt text](../Web/image.png)
+<img width="1286" height="1032" alt="image" src="https://github.com/user-attachments/assets/c5be8cfe-219e-4c23-86a2-a46ac60880bf" />
+
 
 ## RESULT
 
